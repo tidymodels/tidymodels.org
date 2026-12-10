@@ -67,9 +67,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-7fb871b7ec1e5418fbf56993a59670ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-00e69191a930b42b155058873613fefc.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script><link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-569c13ed863e9bbd3d75e2667be9c117.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-bc320df57545ac9804c96e0b4edd92c1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../../site_libs/bootstrap/bootstrap-569c13ed863e9bbd3d75e2667be9c117.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-235d538c61791d1d74b5bc9ba5a3e203.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-4cd91ec36c1ca9b923e78ec9be91b55c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../../site_libs/bootstrap/bootstrap-235d538c61791d1d74b5bc9ba5a3e203.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -829,7 +829,9 @@ Apache Spark installation instructions
 <div class="code-copy-outer-scaffold">
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html">library</a></span><span class="op">(</span><span class="va"><a href="https://spark.posit.co/">sparklyr</a></span><span class="op">)</span></span>
-<span><span class="va">sc</span> <span class="op">&lt;-</span> <span class="fu">spark_connect</span><span class="op">(</span><span class="st">"local"</span>, version <span class="op">=</span> <span class="st">"3.5"</span><span class="op">)</span></span></code></pre></div>
+<span><span class="va">sc</span> <span class="op">&lt;-</span> <span class="fu">spark_connect</span><span class="op">(</span><span class="st">"local"</span>, version <span class="op">=</span> <span class="st">"3.5"</span><span class="op">)</span></span>
+<span><span class="co">#&gt; Warning in writeBin(as.integer(value), con, endian = "big"): problem writing to</span></span>
+<span><span class="co">#&gt; connection</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -861,7 +863,7 @@ h2o installation instructions
 <span><span class="fu">h2o_start</span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="co">#&gt; Warning: JAVA not found, H2O may take minutes trying to connect.</span></span>
 <span><span class="co">#&gt; Warning in h2o.clusterInfo(): </span></span>
-<span><span class="co">#&gt; Your H2O cluster version is (2 years, 11 months and 5 days) old. There may be a newer version available.</span></span>
+<span><span class="co">#&gt; Your H2O cluster version is (2 years, 11 months and 19 days) old. There may be a newer version available.</span></span>
 <span><span class="co">#&gt; Please download and install the latest version from: https://h2o-release.s3.amazonaws.com/h2o/latest_stable.html</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
@@ -1619,10 +1621,10 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2OBinomialModel: gbm</span></span>
-<span><span class="co">#&gt; Model ID:  GBM_model_R_1795640777087_1 </span></span>
+<span><span class="co">#&gt; Model ID:  GBM_model_R_1796870104020_1 </span></span>
 <span><span class="co">#&gt; Model Summary: </span></span>
 <span><span class="co">#&gt;   number_of_trees number_of_internal_trees model_size_in_bytes min_depth</span></span>
-<span><span class="co">#&gt; 1              50                       50               25379         6</span></span>
+<span><span class="co">#&gt; 1              50                       50               25376         6</span></span>
 <span><span class="co">#&gt;   max_depth mean_depth min_leaves max_leaves mean_leaves</span></span>
 <span><span class="co">#&gt; 1         6    6.00000         21         55    35.70000</span></span>
 <span><span class="co">#&gt; </span></span>
@@ -1733,10 +1735,10 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2OBinomialModel: gbm</span></span>
-<span><span class="co">#&gt; Model ID:  GBM_model_R_1795640777087_53 </span></span>
+<span><span class="co">#&gt; Model ID:  GBM_model_R_1796870104020_53 </span></span>
 <span><span class="co">#&gt; Model Summary: </span></span>
 <span><span class="co">#&gt;   number_of_trees number_of_internal_trees model_size_in_bytes min_depth</span></span>
-<span><span class="co">#&gt; 1              50                       50               25377         6</span></span>
+<span><span class="co">#&gt; 1              50                       50               25380         6</span></span>
 <span><span class="co">#&gt;   max_depth mean_depth min_leaves max_leaves mean_leaves</span></span>
 <span><span class="co">#&gt; 1         6    6.00000         21         55    35.70000</span></span>
 <span><span class="co">#&gt; </span></span>
@@ -1901,7 +1903,7 @@ Torch installation instructions
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Formula: Class ~ .</span></span>
 <span><span class="co">#&gt; </span></span>
-<span><span class="co">#&gt; GBTClassificationModel: uid = gradient_boosted_trees__40fb0efe_1b79_44ad_b961_441894905cfa, numTrees=20, numClasses=2, numFeatures=2</span></span></code></pre></div>
+<span><span class="co">#&gt; GBTClassificationModel: uid = gradient_boosted_trees__10876842_65fd_462c_892b_baffee5b2be5, numTrees=20, numClasses=2, numFeatures=2</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -1977,8 +1979,7 @@ Torch installation instructions
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Call:</span></span>
 <span><span class="co">#&gt; C5.0.default(x = x, y = y, trials = trials, rules = TRUE, control</span></span>
-<span><span class="co">#&gt;  = C50::C5.0Control(minCases = minCases, seed = sample.int(10^5,</span></span>
-<span><span class="co">#&gt;  1), earlyStopping = FALSE))</span></span>
+<span><span class="co">#&gt;  = C50::C5.0Control(minCases = 2, seed = 20909L, earlyStopping = FALSE))</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Rule-Based Model</span></span>
 <span><span class="co">#&gt; Number of samples: 785 </span></span>
@@ -2260,7 +2261,7 @@ Torch installation instructions
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Formula: Class ~ .</span></span>
 <span><span class="co">#&gt; </span></span>
-<span><span class="co">#&gt; DecisionTreeClassificationModel: uid=decision_tree_classifier__dd43d1d6_905e_43a6_b1d9_477abf97fb3d, depth=5, numNodes=43, numClasses=2, numFeatures=2</span></span></code></pre></div>
+<span><span class="co">#&gt; DecisionTreeClassificationModel: uid=decision_tree_classifier__96c28bcf_39a6_430e_ba8c_9bb55c650f32, depth=5, numNodes=43, numClasses=2, numFeatures=2</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -3482,7 +3483,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2OBinomialModel: glm</span></span>
-<span><span class="co">#&gt; Model ID:  GLM_model_R_1795640777087_105 </span></span>
+<span><span class="co">#&gt; Model ID:  GLM_model_R_1796870104020_105 </span></span>
 <span><span class="co">#&gt; GLM Model: summary</span></span>
 <span><span class="co">#&gt;     family  link                                regularization</span></span>
 <span><span class="co">#&gt; 1 binomial logit Elastic Net (alpha = 0.5, lambda = 6.162E-4 )</span></span>
@@ -3618,7 +3619,7 @@ Torch installation instructions
 <div class="code-copy-outer-scaffold">
 <div class="sourceCode" id="cb136"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/stats/predict.html">predict</a></span><span class="op">(</span><span class="va">logistic_reg_fit</span>, type <span class="op">=</span> <span class="st">"class"</span>, new_data <span class="op">=</span> <span class="va">bin_test</span><span class="op">)</span></span>
-<span><span class="co">#&gt; 1/1 - 0s - 30ms/step</span></span>
+<span><span class="co">#&gt; 1/1 - 0s - 31ms/step</span></span>
 <span><span class="co">#&gt; # A tibble: 6 × 1</span></span>
 <span><span class="co">#&gt;   .pred_class</span></span>
 <span><span class="co">#&gt;   &lt;fct&gt;      </span></span>
@@ -3629,16 +3630,16 @@ Torch installation instructions
 <span><span class="co">#&gt; 5 Class2     </span></span>
 <span><span class="co">#&gt; 6 Class2</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/stats/predict.html">predict</a></span><span class="op">(</span><span class="va">logistic_reg_fit</span>, type <span class="op">=</span> <span class="st">"prob"</span>, new_data <span class="op">=</span> <span class="va">bin_test</span><span class="op">)</span></span>
-<span><span class="co">#&gt; 1/1 - 0s - 19ms/step</span></span>
+<span><span class="co">#&gt; 1/1 - 0s - 18ms/step</span></span>
 <span><span class="co">#&gt; # A tibble: 6 × 2</span></span>
 <span><span class="co">#&gt;   .pred_Class1 .pred_Class2</span></span>
 <span><span class="co">#&gt;          &lt;dbl&gt;        &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1       0.703         0.297</span></span>
-<span><span class="co">#&gt; 2       0.283         0.717</span></span>
-<span><span class="co">#&gt; 3       0.471         0.529</span></span>
-<span><span class="co">#&gt; 4       0.0275        0.973</span></span>
-<span><span class="co">#&gt; 5       0.0950        0.905</span></span>
-<span><span class="co">#&gt; 6       0.351         0.649</span></span></code></pre></div>
+<span><span class="co">#&gt; 1       0.705         0.295</span></span>
+<span><span class="co">#&gt; 2       0.284         0.716</span></span>
+<span><span class="co">#&gt; 3       0.477         0.523</span></span>
+<span><span class="co">#&gt; 4       0.0284        0.972</span></span>
+<span><span class="co">#&gt; 5       0.0978        0.902</span></span>
+<span><span class="co">#&gt; 6       0.350         0.650</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -4188,7 +4189,7 @@ Torch installation instructions
 <span><span class="co">#&gt;   Optimizer: "LBFGS"</span></span>
 <span><span class="co">#&gt;   Device: "cpu"</span></span>
 <span><span class="co">#&gt;   # Parameters: 17</span></span>
-<span><span class="co">#&gt;   validation loss after 9 epochs: 0.449</span></span></code></pre></div>
+<span><span class="co">#&gt;   validation loss after 10 epochs: 0.449</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -4210,12 +4211,12 @@ Torch installation instructions
 <span><span class="co">#&gt; # A tibble: 6 × 2</span></span>
 <span><span class="co">#&gt;   .pred_Class1 .pred_Class2</span></span>
 <span><span class="co">#&gt;          &lt;dbl&gt;        &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1        0.398       0.602 </span></span>
-<span><span class="co">#&gt; 2        0.851       0.149 </span></span>
-<span><span class="co">#&gt; 3        0.468       0.532 </span></span>
-<span><span class="co">#&gt; 4        0.976       0.0243</span></span>
-<span><span class="co">#&gt; 5        0.946       0.0537</span></span>
-<span><span class="co">#&gt; 6        0.824       0.176</span></span></code></pre></div>
+<span><span class="co">#&gt; 1        0.400       0.600 </span></span>
+<span><span class="co">#&gt; 2        0.859       0.141 </span></span>
+<span><span class="co">#&gt; 3        0.471       0.529 </span></span>
+<span><span class="co">#&gt; 4        0.976       0.0240</span></span>
+<span><span class="co">#&gt; 5        0.948       0.0518</span></span>
+<span><span class="co">#&gt; 6        0.836       0.164</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -4256,7 +4257,7 @@ Torch installation instructions
 <span><span class="co">#&gt;   Optimizer: "LBFGS"</span></span>
 <span><span class="co">#&gt;   Device: "cpu"</span></span>
 <span><span class="co">#&gt;   # Parameters: 29</span></span>
-<span><span class="co">#&gt;   validation loss after 11 epochs: 0.427</span></span></code></pre></div>
+<span><span class="co">#&gt;   validation loss after 11 epochs: 0.424</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -4278,12 +4279,12 @@ Torch installation instructions
 <span><span class="co">#&gt; # A tibble: 6 × 2</span></span>
 <span><span class="co">#&gt;   .pred_Class1 .pred_Class2</span></span>
 <span><span class="co">#&gt;          &lt;dbl&gt;        &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1        0.378       0.622 </span></span>
-<span><span class="co">#&gt; 2        0.902       0.0985</span></span>
-<span><span class="co">#&gt; 3        0.521       0.479 </span></span>
-<span><span class="co">#&gt; 4        0.932       0.0683</span></span>
-<span><span class="co">#&gt; 5        0.917       0.0834</span></span>
-<span><span class="co">#&gt; 6        0.898       0.102</span></span></code></pre></div>
+<span><span class="co">#&gt; 1        0.394       0.606 </span></span>
+<span><span class="co">#&gt; 2        0.903       0.0972</span></span>
+<span><span class="co">#&gt; 3        0.520       0.480 </span></span>
+<span><span class="co">#&gt; 4        0.942       0.0583</span></span>
+<span><span class="co">#&gt; 5        0.934       0.0662</span></span>
+<span><span class="co">#&gt; 6        0.896       0.104</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -4323,7 +4324,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2OBinomialModel: deeplearning</span></span>
-<span><span class="co">#&gt; Model ID:  DeepLearning_model_R_1795640777087_107 </span></span>
+<span><span class="co">#&gt; Model ID:  DeepLearning_model_R_1796870104020_107 </span></span>
 <span><span class="co">#&gt; Status of Neuron Layers: predicting .outcome, 2-class classification, bernoulli distribution, CrossEntropy loss, 1,002 weights/biases, 16.9 KB, 7,850 training samples, mini-batch size 1</span></span>
 <span><span class="co">#&gt;   layer units      type dropout       l1       l2 mean_rate rate_rms momentum</span></span>
 <span><span class="co">#&gt; 1     1     2     Input  0.00 %       NA       NA        NA       NA       NA</span></span>
@@ -4470,12 +4471,12 @@ Torch installation instructions
 <span><span class="co">#&gt; # A tibble: 6 × 2</span></span>
 <span><span class="co">#&gt;   .pred_Class1 .pred_Class2</span></span>
 <span><span class="co">#&gt;          &lt;dbl&gt;        &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1        0.575        0.425</span></span>
-<span><span class="co">#&gt; 2        0.387        0.613</span></span>
-<span><span class="co">#&gt; 3        0.448        0.552</span></span>
-<span><span class="co">#&gt; 4        0.327        0.673</span></span>
-<span><span class="co">#&gt; 5        0.338        0.662</span></span>
-<span><span class="co">#&gt; 6        0.412        0.588</span></span></code></pre></div>
+<span><span class="co">#&gt; 1        0.577        0.423</span></span>
+<span><span class="co">#&gt; 2        0.392        0.608</span></span>
+<span><span class="co">#&gt; 3        0.453        0.547</span></span>
+<span><span class="co">#&gt; 4        0.330        0.670</span></span>
+<span><span class="co">#&gt; 5        0.342        0.658</span></span>
+<span><span class="co">#&gt; 6        0.415        0.585</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -4592,7 +4593,7 @@ Torch installation instructions
 <span><span class="co">#&gt;   Penalty: 0.001, 0% L1</span></span>
 <span><span class="co">#&gt;   Device: "cpu"</span></span>
 <span><span class="co">#&gt;   # Parameters: 9</span></span>
-<span><span class="co">#&gt;   validation loss after 3 epochs: 0.954</span></span></code></pre></div>
+<span><span class="co">#&gt;   validation loss after 2 epochs: 0.954</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -4617,11 +4618,11 @@ Torch installation instructions
 <span><span class="co">#&gt;   .pred_one .pred_two .pred_three</span></span>
 <span><span class="co">#&gt;       &lt;dbl&gt;     &lt;dbl&gt;       &lt;dbl&gt;</span></span>
 <span><span class="co">#&gt; 1   0.133     0.190        0.677 </span></span>
-<span><span class="co">#&gt; 2   0.304     0.174        0.521 </span></span>
+<span><span class="co">#&gt; 2   0.304     0.175        0.521 </span></span>
 <span><span class="co">#&gt; 3   0.359     0.193        0.448 </span></span>
 <span><span class="co">#&gt; 4   0.983     0.00134      0.0161</span></span>
 <span><span class="co">#&gt; 5   0.946     0.00293      0.0506</span></span>
-<span><span class="co">#&gt; 6   0.00369   0.792        0.204 </span></span>
+<span><span class="co">#&gt; 6   0.00368   0.792        0.204 </span></span>
 <span><span class="co">#&gt; 7   0.0627    0.419        0.519 </span></span>
 <span><span class="co">#&gt; 8   0.442     0.0399       0.518</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
@@ -4773,7 +4774,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2OMultinomialModel: glm</span></span>
-<span><span class="co">#&gt; Model ID:  GLM_model_R_1795640777087_119 </span></span>
+<span><span class="co">#&gt; Model ID:  GLM_model_R_1796870104020_119 </span></span>
 <span><span class="co">#&gt; GLM Model: summary</span></span>
 <span><span class="co">#&gt;        family        link                                regularization</span></span>
 <span><span class="co">#&gt; 1 multinomial multinomial Elastic Net (alpha = 0.5, lambda = 4.372E-4 )</span></span>
@@ -4912,25 +4913,25 @@ Torch installation instructions
 <span><span class="co">#&gt;   &lt;fct&gt;      </span></span>
 <span><span class="co">#&gt; 1 three      </span></span>
 <span><span class="co">#&gt; 2 three      </span></span>
-<span><span class="co">#&gt; 3 &lt;NA&gt;       </span></span>
+<span><span class="co">#&gt; 3 two        </span></span>
 <span><span class="co">#&gt; 4 &lt;NA&gt;       </span></span>
 <span><span class="co">#&gt; 5 &lt;NA&gt;       </span></span>
 <span><span class="co">#&gt; 6 three      </span></span>
 <span><span class="co">#&gt; 7 three      </span></span>
 <span><span class="co">#&gt; 8 three</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/stats/predict.html">predict</a></span><span class="op">(</span><span class="va">multinom_reg_fit</span>, type <span class="op">=</span> <span class="st">"prob"</span>, new_data <span class="op">=</span> <span class="va">mtl_test</span><span class="op">)</span></span>
-<span><span class="co">#&gt; 1/1 - 0s - 20ms/step</span></span>
+<span><span class="co">#&gt; 1/1 - 0s - 22ms/step</span></span>
 <span><span class="co">#&gt; # A tibble: 8 × 3</span></span>
 <span><span class="co">#&gt;   .pred_one .pred_two .pred_three</span></span>
 <span><span class="co">#&gt;       &lt;dbl&gt;     &lt;dbl&gt;       &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1     0.320    0.545        0.135</span></span>
-<span><span class="co">#&gt; 2     0.360    0.363        0.276</span></span>
-<span><span class="co">#&gt; 3     0.357    0.284        0.359</span></span>
-<span><span class="co">#&gt; 4     0.208    0.0548       0.737</span></span>
-<span><span class="co">#&gt; 5     0.312    0.156        0.531</span></span>
-<span><span class="co">#&gt; 6     0.334    0.506        0.161</span></span>
-<span><span class="co">#&gt; 7     0.346    0.462        0.193</span></span>
-<span><span class="co">#&gt; 8     0.328    0.523        0.149</span></span></code></pre></div>
+<span><span class="co">#&gt; 1     0.320    0.546        0.134</span></span>
+<span><span class="co">#&gt; 2     0.361    0.363        0.275</span></span>
+<span><span class="co">#&gt; 3     0.359    0.283        0.358</span></span>
+<span><span class="co">#&gt; 4     0.212    0.0552       0.733</span></span>
+<span><span class="co">#&gt; 5     0.316    0.158        0.526</span></span>
+<span><span class="co">#&gt; 6     0.335    0.503        0.162</span></span>
+<span><span class="co">#&gt; 7     0.346    0.461        0.193</span></span>
+<span><span class="co">#&gt; 8     0.327    0.526        0.147</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -5039,7 +5040,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2OBinomialModel: naivebayes</span></span>
-<span><span class="co">#&gt; Model ID:  NaiveBayes_model_R_1795640777087_120 </span></span>
+<span><span class="co">#&gt; Model ID:  NaiveBayes_model_R_1796870104020_120 </span></span>
 <span><span class="co">#&gt; Model Summary: </span></span>
 <span><span class="co">#&gt;   number_of_response_levels min_apriori_probability max_apriori_probability</span></span>
 <span><span class="co">#&gt; 1                         2                 0.44713                 0.55287</span></span>
@@ -5825,10 +5826,10 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2OBinomialModel: drf</span></span>
-<span><span class="co">#&gt; Model ID:  DRF_model_R_1795640777087_122 </span></span>
+<span><span class="co">#&gt; Model ID:  DRF_model_R_1796870104020_122 </span></span>
 <span><span class="co">#&gt; Model Summary: </span></span>
 <span><span class="co">#&gt;   number_of_trees number_of_internal_trees model_size_in_bytes min_depth</span></span>
-<span><span class="co">#&gt; 1              50                       50               92548        13</span></span>
+<span><span class="co">#&gt; 1              50                       50               92542        13</span></span>
 <span><span class="co">#&gt;   max_depth mean_depth min_leaves max_leaves mean_leaves</span></span>
 <span><span class="co">#&gt; 1        20   16.82000        119        170   142.84000</span></span>
 <span><span class="co">#&gt; </span></span>
@@ -6162,7 +6163,7 @@ Torch installation instructions
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Formula: Class ~ .</span></span>
 <span><span class="co">#&gt; </span></span>
-<span><span class="co">#&gt; RandomForestClassificationModel: uid=random_forest__a246006e_1b84_449e_90a5_14d9e7f01391, numTrees=20, numClasses=2, numFeatures=2</span></span></code></pre></div>
+<span><span class="co">#&gt; RandomForestClassificationModel: uid=random_forest__655b2526_e51b_4520_9dc4_182b2ab7d9af, numTrees=20, numClasses=2, numFeatures=2</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -6310,7 +6311,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2OBinomialModel: rulefit</span></span>
-<span><span class="co">#&gt; Model ID:  RuleFit_model_R_1795640777087_173 </span></span>
+<span><span class="co">#&gt; Model ID:  RuleFit_model_R_1796870104020_173 </span></span>
 <span><span class="co">#&gt; Rulefit Model Summary: </span></span>
 <span><span class="co">#&gt;     family  link            regularization number_of_predictors_total</span></span>
 <span><span class="co">#&gt; 1 binomial logit Lasso (lambda = 0.03081 )                       2328</span></span>
@@ -7201,10 +7202,10 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2ORegressionModel: gbm</span></span>
-<span><span class="co">#&gt; Model ID:  GBM_model_R_1795640777087_329 </span></span>
+<span><span class="co">#&gt; Model ID:  GBM_model_R_1796870104020_329 </span></span>
 <span><span class="co">#&gt; Model Summary: </span></span>
 <span><span class="co">#&gt;   number_of_trees number_of_internal_trees model_size_in_bytes min_depth</span></span>
-<span><span class="co">#&gt; 1              50                       50               20475         6</span></span>
+<span><span class="co">#&gt; 1              50                       50               20472         6</span></span>
 <span><span class="co">#&gt;   max_depth mean_depth min_leaves max_leaves mean_leaves</span></span>
 <span><span class="co">#&gt; 1         6    6.00000         14         43    27.92000</span></span>
 <span><span class="co">#&gt; </span></span>
@@ -7275,10 +7276,10 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2ORegressionModel: gbm</span></span>
-<span><span class="co">#&gt; Model ID:  GBM_model_R_1795640777087_330 </span></span>
+<span><span class="co">#&gt; Model ID:  GBM_model_R_1796870104020_330 </span></span>
 <span><span class="co">#&gt; Model Summary: </span></span>
 <span><span class="co">#&gt;   number_of_trees number_of_internal_trees model_size_in_bytes min_depth</span></span>
-<span><span class="co">#&gt; 1              50                       50               20474         6</span></span>
+<span><span class="co">#&gt; 1              50                       50               20475         6</span></span>
 <span><span class="co">#&gt;   max_depth mean_depth min_leaves max_leaves mean_leaves</span></span>
 <span><span class="co">#&gt; 1         6    6.00000         14         43    27.92000</span></span>
 <span><span class="co">#&gt; </span></span>
@@ -7395,7 +7396,7 @@ Torch installation instructions
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Formula: compressive_strength ~ .</span></span>
 <span><span class="co">#&gt; </span></span>
-<span><span class="co">#&gt; GBTRegressionModel: uid=gradient_boosted_trees__ef1b110f_e089_4a7b_b0ec_0629d37e787b, numTrees=20, numFeatures=8</span></span></code></pre></div>
+<span><span class="co">#&gt; GBTRegressionModel: uid=gradient_boosted_trees__dee59975_a7a8_40fa_adc9_09d282bbe538, numTrees=20, numFeatures=8</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -7658,7 +7659,7 @@ Torch installation instructions
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Formula: compressive_strength ~ .</span></span>
 <span><span class="co">#&gt; </span></span>
-<span><span class="co">#&gt; DecisionTreeRegressionModel: uid=decision_tree_regressor__61cb5f26_3c7d_4ba8_b88a_a0069fa9b100, depth=5, numNodes=63, numFeatures=8</span></span></code></pre></div>
+<span><span class="co">#&gt; DecisionTreeRegressionModel: uid=decision_tree_regressor__b26abe9e_f739_4a57_a2c2_9920ff569cd3, depth=5, numNodes=63, numFeatures=8</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -8346,7 +8347,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2ORegressionModel: glm</span></span>
-<span><span class="co">#&gt; Model ID:  GLM_model_R_1795640777087_331 </span></span>
+<span><span class="co">#&gt; Model ID:  GLM_model_R_1796870104020_331 </span></span>
 <span><span class="co">#&gt; GLM Model: summary</span></span>
 <span><span class="co">#&gt;     family     link                               regularization</span></span>
 <span><span class="co">#&gt; 1 gaussian identity Elastic Net (alpha = 0.5, lambda = 0.01903 )</span></span>
@@ -8447,18 +8448,18 @@ Torch installation instructions
 <div class="code-copy-outer-scaffold">
 <div class="sourceCode" id="cb346"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/stats/predict.html">predict</a></span><span class="op">(</span><span class="va">linear_reg_fit</span>, new_data <span class="op">=</span> <span class="va">reg_test</span><span class="op">)</span></span>
-<span><span class="co">#&gt; 1/1 - 0s - 31ms/step</span></span>
+<span><span class="co">#&gt; 1/1 - 0s - 35ms/step</span></span>
 <span><span class="co">#&gt; # A tibble: 8 × 1</span></span>
 <span><span class="co">#&gt;     .pred</span></span>
 <span><span class="co">#&gt;     &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1 -0.431 </span></span>
-<span><span class="co">#&gt; 2  0.147 </span></span>
-<span><span class="co">#&gt; 3 -0.808 </span></span>
-<span><span class="co">#&gt; 4  1.10  </span></span>
-<span><span class="co">#&gt; 5  0.0963</span></span>
-<span><span class="co">#&gt; 6  0.0726</span></span>
-<span><span class="co">#&gt; 7  0.134 </span></span>
-<span><span class="co">#&gt; 8  0.556</span></span></code></pre></div>
+<span><span class="co">#&gt; 1 -0.448 </span></span>
+<span><span class="co">#&gt; 2  0.153 </span></span>
+<span><span class="co">#&gt; 3 -0.823 </span></span>
+<span><span class="co">#&gt; 4  1.11  </span></span>
+<span><span class="co">#&gt; 5  0.0853</span></span>
+<span><span class="co">#&gt; 6  0.0681</span></span>
+<span><span class="co">#&gt; 7  0.130 </span></span>
+<span><span class="co">#&gt; 8  0.548</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -9005,7 +9006,7 @@ Torch installation instructions
 <span><span class="co">#&gt;   Optimizer: "LBFGS"</span></span>
 <span><span class="co">#&gt;   Device: "cpu"</span></span>
 <span><span class="co">#&gt;   # Parameters: 13</span></span>
-<span><span class="co">#&gt;   scaled validation loss after 3 epochs: 0.465</span></span></code></pre></div>
+<span><span class="co">#&gt;   scaled validation loss after 3 epochs: 0.477</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -9017,12 +9018,12 @@ Torch installation instructions
 <span><span class="co">#&gt; # A tibble: 8 × 1</span></span>
 <span><span class="co">#&gt;   .pred</span></span>
 <span><span class="co">#&gt;   &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1  32.2</span></span>
+<span><span class="co">#&gt; 1  32.1</span></span>
 <span><span class="co">#&gt; 2  33.9</span></span>
-<span><span class="co">#&gt; 3  27.3</span></span>
-<span><span class="co">#&gt; 4  44.7</span></span>
+<span><span class="co">#&gt; 3  27.1</span></span>
+<span><span class="co">#&gt; 4  44.8</span></span>
 <span><span class="co">#&gt; 5  37.0</span></span>
-<span><span class="co">#&gt; 6  35.3</span></span>
+<span><span class="co">#&gt; 6  35.2</span></span>
 <span><span class="co">#&gt; 7  35.8</span></span>
 <span><span class="co">#&gt; 8  41.7</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
@@ -9064,7 +9065,7 @@ Torch installation instructions
 <span><span class="co">#&gt;   Optimizer: "LBFGS"</span></span>
 <span><span class="co">#&gt;   Device: "cpu"</span></span>
 <span><span class="co">#&gt;   # Parameters: 25</span></span>
-<span><span class="co">#&gt;   scaled validation loss after 29 epochs: 0.206</span></span></code></pre></div>
+<span><span class="co">#&gt;   scaled validation loss after 25 epochs: 0.228</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -9076,14 +9077,14 @@ Torch installation instructions
 <span><span class="co">#&gt; # A tibble: 8 × 1</span></span>
 <span><span class="co">#&gt;   .pred</span></span>
 <span><span class="co">#&gt;   &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1  25.7</span></span>
-<span><span class="co">#&gt; 2  42.0</span></span>
-<span><span class="co">#&gt; 3  24.3</span></span>
-<span><span class="co">#&gt; 4  57.8</span></span>
-<span><span class="co">#&gt; 5  34.9</span></span>
-<span><span class="co">#&gt; 6  39.8</span></span>
-<span><span class="co">#&gt; 7  40.9</span></span>
-<span><span class="co">#&gt; 8  41.5</span></span></code></pre></div>
+<span><span class="co">#&gt; 1  26.1</span></span>
+<span><span class="co">#&gt; 2  42.4</span></span>
+<span><span class="co">#&gt; 3  22.3</span></span>
+<span><span class="co">#&gt; 4  55.9</span></span>
+<span><span class="co">#&gt; 5  35.2</span></span>
+<span><span class="co">#&gt; 6  38.3</span></span>
+<span><span class="co">#&gt; 7  39.4</span></span>
+<span><span class="co">#&gt; 8  42.1</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -9123,7 +9124,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2ORegressionModel: deeplearning</span></span>
-<span><span class="co">#&gt; Model ID:  DeepLearning_model_R_1795640777087_332 </span></span>
+<span><span class="co">#&gt; Model ID:  DeepLearning_model_R_1796870104020_332 </span></span>
 <span><span class="co">#&gt; Status of Neuron Layers: predicting .outcome, regression, gaussian distribution, Quadratic loss, 801 weights/biases, 14.5 KB, 920 training samples, mini-batch size 1</span></span>
 <span><span class="co">#&gt;   layer units      type dropout       l1       l2 mean_rate rate_rms momentum</span></span>
 <span><span class="co">#&gt; 1     1     2     Input  0.00 %       NA       NA        NA       NA       NA</span></span>
@@ -9213,18 +9214,18 @@ Torch installation instructions
 <div class="code-copy-outer-scaffold">
 <div class="sourceCode" id="cb384"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/stats/predict.html">predict</a></span><span class="op">(</span><span class="va">mlp_fit</span>, new_data <span class="op">=</span> <span class="va">reg_test</span><span class="op">)</span></span>
-<span><span class="co">#&gt; 1/1 - 0s - 31ms/step</span></span>
+<span><span class="co">#&gt; 1/1 - 0s - 60ms/step</span></span>
 <span><span class="co">#&gt; # A tibble: 8 × 1</span></span>
 <span><span class="co">#&gt;     .pred</span></span>
 <span><span class="co">#&gt;     &lt;dbl&gt;</span></span>
-<span><span class="co">#&gt; 1 -0.0432</span></span>
-<span><span class="co">#&gt; 2 -0.143 </span></span>
-<span><span class="co">#&gt; 3 -0.0172</span></span>
-<span><span class="co">#&gt; 4 -0.155 </span></span>
-<span><span class="co">#&gt; 5 -0.104 </span></span>
-<span><span class="co">#&gt; 6 -0.106 </span></span>
+<span><span class="co">#&gt; 1 -0.0436</span></span>
+<span><span class="co">#&gt; 2 -0.141 </span></span>
+<span><span class="co">#&gt; 3 -0.0114</span></span>
+<span><span class="co">#&gt; 4 -0.156 </span></span>
+<span><span class="co">#&gt; 5 -0.106 </span></span>
+<span><span class="co">#&gt; 6 -0.107 </span></span>
 <span><span class="co">#&gt; 7 -0.112 </span></span>
-<span><span class="co">#&gt; 8 -0.138</span></span></code></pre></div>
+<span><span class="co">#&gt; 8 -0.140</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -9798,7 +9799,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2ORegressionModel: glm</span></span>
-<span><span class="co">#&gt; Model ID:  GLM_model_R_1795640777087_333 </span></span>
+<span><span class="co">#&gt; Model ID:  GLM_model_R_1796870104020_333 </span></span>
 <span><span class="co">#&gt; GLM Model: summary</span></span>
 <span><span class="co">#&gt;    family link                               regularization</span></span>
 <span><span class="co">#&gt; 1 poisson  log Elastic Net (alpha = 0.5, lambda = 0.01194 )</span></span>
@@ -10431,7 +10432,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2ORegressionModel: drf</span></span>
-<span><span class="co">#&gt; Model ID:  DRF_model_R_1795640777087_334 </span></span>
+<span><span class="co">#&gt; Model ID:  DRF_model_R_1796870104020_334 </span></span>
 <span><span class="co">#&gt; Model Summary: </span></span>
 <span><span class="co">#&gt;   number_of_trees number_of_internal_trees model_size_in_bytes min_depth</span></span>
 <span><span class="co">#&gt; 1              50                       50               22989         6</span></span>
@@ -10709,7 +10710,7 @@ Torch installation instructions
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; Formula: compressive_strength ~ .</span></span>
 <span><span class="co">#&gt; </span></span>
-<span><span class="co">#&gt; RandomForestRegressionModel: uid=random_forest__fec8c03e_312b_4df9_8974_832040093de6, numTrees=20, numFeatures=8</span></span></code></pre></div>
+<span><span class="co">#&gt; RandomForestRegressionModel: uid=random_forest__c3aceced_27b5_4793_8689_87dc135874f5, numTrees=20, numFeatures=8</span></span></code></pre></div>
 <button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button>
 </div>
 </div>
@@ -10841,7 +10842,7 @@ Torch installation instructions
 <span><span class="co">#&gt; ==============</span></span>
 <span><span class="co">#&gt; </span></span>
 <span><span class="co">#&gt; H2ORegressionModel: rulefit</span></span>
-<span><span class="co">#&gt; Model ID:  RuleFit_model_R_1795640777087_335 </span></span>
+<span><span class="co">#&gt; Model ID:  RuleFit_model_R_1796870104020_335 </span></span>
 <span><span class="co">#&gt; Rulefit Model Summary: </span></span>
 <span><span class="co">#&gt;     family     link           regularization number_of_predictors_total</span></span>
 <span><span class="co">#&gt; 1 gaussian identity Lasso (lambda = 0.9516 )                       1801</span></span>
@@ -12689,7 +12690,7 @@ Torch installation instructions
 #&gt;  agua            0.1.4      2024-06-04
 #&gt;  aorsf           0.1.6      2025-12-11
 #&gt;  baguette        1.2.0      2026-11-24
-#&gt;  bonsai          0.4.1      2026-05-21
+#&gt;  bonsai          0.5.0      2026-11-26
 #&gt;  broom           1.0.13     2026-05-14
 #&gt;  brulee          1.3.0      2026-11-25
 #&gt;  C50             1.0.1      2026-11-23
@@ -12698,12 +12699,12 @@ Torch installation instructions
 #&gt;  Cubist          1.0.0      2026-11-19
 #&gt;  dbarts          0.9-34     2026-08-21
 #&gt;  dials           1.4.5      2026-11-11
-#&gt;  discrim         1.1.0      2025-12-02
+#&gt;  discrim         1.2.0      2026-11-26
 #&gt;  dplyr           1.2.1      2026-04-03
 #&gt;  earth           5.3.6      2026-08-21
-#&gt;  flexsurv        2.3.2      2024-08-17
-#&gt;  gee             4.13-30    2026-08-03
-#&gt;  ggplot2         4.0.4      2026-11-14
+#&gt;  flexsurv        2.4.0      2026-12-08
+#&gt;  gee             4.13-31    2026-11-30
+#&gt;  ggplot2         4.0.5      2026-12-03
 #&gt;  glmnet          5.2        2026-10-28
 #&gt;  grf             2.6.1      2026-03-04
 #&gt;  h2o             3.44.0.3   2024-01-11
@@ -12718,10 +12719,10 @@ Torch installation instructions
 #&gt;  lme4            2.1-0      2026-10-23
 #&gt;  mboost          2.9-14     2026-09-06
 #&gt;  mda             0.5-5      2024-11-07
-#&gt;  mixOmics        6.36.0     2026-04-28 Bioconductor 3.23 (R 4.6.2)
+#&gt;  mixOmics        6.38.0     2026-11-23 Bioconductor 3.24 (R 4.6.2)
 #&gt;  multilevelmod   1.0.0      2022-06-17
 #&gt;  naivebayes      1.0.0      2024-03-16
-#&gt;  parsnip         1.6.1      2026-09-27
+#&gt;  parsnip         1.7.0      2026-11-26
 #&gt;  partykit        1.3-2      2026-11-07
 #&gt;  pec             2025.06.24 2025-07-24
 #&gt;  plsmod          1.0.0      2022-09-06
@@ -12736,9 +12737,9 @@ Torch installation instructions
 #&gt;  rlang           1.3.0      2026-07-05
 #&gt;  rsample         1.3.2      2026-01-30
 #&gt;  rstanarm        2.32.2     2025-09-30
-#&gt;  rules           1.0.3      2026-01-27
+#&gt;  rules           1.1.0      2026-11-26
 #&gt;  sda             1.3.9      2025-04-08
-#&gt;  sparklyr        1.9.6      2026-10-05
+#&gt;  sparklyr        1.9.7      2026-12-05
 #&gt;  sparsediscrim   0.3.0      2021-07-01
 #&gt;  survival        3.8-13     2026-11-23
 #&gt;  tibble          3.3.1      2026-01-11
