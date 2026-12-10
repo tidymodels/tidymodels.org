@@ -422,10 +422,10 @@ This final plot compares the performance of the random forest and regularized re
 #>  broom          1.0.13  2026-05-14
 #>  dials          1.4.5   2026-11-11
 #>  dplyr          1.2.1   2026-04-03
-#>  ggplot2        4.0.4   2026-11-14
+#>  ggplot2        4.0.5   2026-12-03
 #>  glmnet         5.2     2026-10-28
 #>  infer          1.1.0   2025-12-18
-#>  parsnip        1.6.1   2026-09-27
+#>  parsnip        1.7.0   2026-11-26
 #>  purrr          1.2.2   2026-04-10
 #>  randomForest   4.7-1.2 2024-09-22
 #>  ranger         0.18.0  2026-01-16

@@ -479,11 +479,11 @@ If you are interested and would like to learn more, try these resources:
 #>  broom            1.0.13  2026-05-14
 #>  dials            1.4.5   2026-11-11
 #>  dplyr            1.2.1   2026-04-03
-#>  future           1.82.0  2026-11-02
-#>  ggplot2          4.0.4   2026-11-14
+#>  future           1.83.0  2026-12-05
+#>  ggplot2          4.0.5   2026-12-03
 #>  infer            1.1.0   2025-12-18
 #>  nnet             7.3-21  2026-08-03
-#>  parsnip          1.6.1   2026-09-27
+#>  parsnip          1.7.0   2026-11-26
 #>  probably         1.2.0   2025-10-16
 #>  purrr            1.2.2   2026-04-10
 #>  quantregForest   1.4-0   2026-07-03

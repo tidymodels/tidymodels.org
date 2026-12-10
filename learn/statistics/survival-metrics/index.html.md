@@ -407,11 +407,11 @@ tidymodels has two time-dependent metrics for characterizing the performance of 
 #>  censored       0.4.0   2026-11-13
 #>  dials          1.4.5   2026-11-11
 #>  dplyr          1.2.1   2026-04-03
-#>  future         1.82.0  2026-11-02
-#>  ggplot2        4.0.4   2026-11-14
+#>  future         1.83.0  2026-12-05
+#>  ggplot2        4.0.5   2026-12-03
 #>  infer          1.1.0   2025-12-18
 #>  modeldatatoo   0.3.0   2024-03-29
-#>  parsnip        1.6.1   2026-09-27
+#>  parsnip        1.7.0   2026-11-26
 #>  patchwork      1.3.2   2025-08-25
 #>  probably       1.2.0   2025-10-16
 #>  purrr          1.2.2   2026-04-10
