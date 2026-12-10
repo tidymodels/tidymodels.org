@@ -181,6 +181,8 @@ Once that is working, you can get ready to fit models using:
 ```{.r .cell-code}
 library(sparklyr)
 sc <- spark_connect("local", version = "3.5")
+#> Warning in writeBin(as.integer(value), con, endian = "big"): problem writing to
+#> connection
 ```
 :::
 
@@ -219,7 +221,7 @@ library(agua)
 h2o_start()
 #> Warning: JAVA not found, H2O may take minutes trying to connect.
 #> Warning in h2o.clusterInfo(): 
-#> Your H2O cluster version is (2 years, 11 months and 5 days) old. There may be a newer version available.
+#> Your H2O cluster version is (2 years, 11 months and 19 days) old. There may be a newer version available.
 #> Please download and install the latest version from: https://h2o-release.s3.amazonaws.com/h2o/latest_stable.html
 ```
 :::
@@ -1389,8 +1391,7 @@ C5_rules_fit
 #> 
 #> Call:
 #> C5.0.default(x = x, y = y, trials = trials, rules = TRUE, control
-#>  = C50::C5.0Control(minCases = minCases, seed = sample.int(10^5,
-#>  1), earlyStopping = FALSE))
+#>  = C50::C5.0Control(minCases = 2, seed = 20909L, earlyStopping = FALSE))
 #> 
 #> Rule-Based Model
 #> Number of samples: 785 
@@ -3072,7 +3073,7 @@ The holdout data can be predicted:
 
 ```{.r .cell-code}
 predict(logistic_reg_fit, type = "class", new_data = bin_test)
-#> 1/1 - 0s - 30ms/step
+#> 1/1 - 0s - 31ms/step
 #> # A tibble: 6 × 1
 #>   .pred_class
 #>   <fct>      
@@ -3083,16 +3084,16 @@ predict(logistic_reg_fit, type = "class", new_data = bin_test)
 #> 5 Class2     
 #> 6 Class2
 predict(logistic_reg_fit, type = "prob", new_data = bin_test)
-#> 1/1 - 0s - 19ms/step
+#> 1/1 - 0s - 18ms/step
 #> # A tibble: 6 × 2
 #>   .pred_Class1 .pred_Class2
 #>          <dbl>        <dbl>
-#> 1       0.703         0.297
-#> 2       0.283         0.717
-#> 3       0.471         0.529
-#> 4       0.0275        0.973
-#> 5       0.0950        0.905
-#> 6       0.351         0.649
+#> 1       0.705         0.295
+#> 2       0.284         0.716
+#> 3       0.477         0.523
+#> 4       0.0284        0.972
+#> 5       0.0978        0.902
+#> 6       0.350         0.650
 ```
 :::
 
@@ -3655,7 +3656,7 @@ mlp_fit
 #>   Optimizer: "LBFGS"
 #>   Device: "cpu"
 #>   # Parameters: 17
-#>   validation loss after 9 epochs: 0.449
+#>   validation loss after 10 epochs: 0.449
 ```
 :::
 
@@ -3678,12 +3679,12 @@ predict(mlp_fit, type = "prob", new_data = bin_test)
 #> # A tibble: 6 × 2
 #>   .pred_Class1 .pred_Class2
 #>          <dbl>        <dbl>
-#> 1        0.398       0.602 
-#> 2        0.851       0.149 
-#> 3        0.468       0.532 
-#> 4        0.976       0.0243
-#> 5        0.946       0.0537
-#> 6        0.824       0.176
+#> 1        0.400       0.600 
+#> 2        0.859       0.141 
+#> 3        0.471       0.529 
+#> 4        0.976       0.0240
+#> 5        0.948       0.0518
+#> 6        0.836       0.164
 ```
 :::
 
@@ -3726,7 +3727,7 @@ mlp_fit
 #>   Optimizer: "LBFGS"
 #>   Device: "cpu"
 #>   # Parameters: 29
-#>   validation loss after 11 epochs: 0.427
+#>   validation loss after 11 epochs: 0.424
 ```
 :::
 
@@ -3749,12 +3750,12 @@ predict(mlp_fit, type = "prob", new_data = bin_test)
 #> # A tibble: 6 × 2
 #>   .pred_Class1 .pred_Class2
 #>          <dbl>        <dbl>
-#> 1        0.378       0.622 
-#> 2        0.902       0.0985
-#> 3        0.521       0.479 
-#> 4        0.932       0.0683
-#> 5        0.917       0.0834
-#> 6        0.898       0.102
+#> 1        0.394       0.606 
+#> 2        0.903       0.0972
+#> 3        0.520       0.480 
+#> 4        0.942       0.0583
+#> 5        0.934       0.0662
+#> 6        0.896       0.104
 ```
 :::
 
@@ -3948,12 +3949,12 @@ predict(mlp_fit, type = "prob", new_data = bin_test)
 #> # A tibble: 6 × 2
 #>   .pred_Class1 .pred_Class2
 #>          <dbl>        <dbl>
-#> 1        0.575        0.425
-#> 2        0.387        0.613
-#> 3        0.448        0.552
-#> 4        0.327        0.673
-#> 5        0.338        0.662
-#> 6        0.412        0.588
+#> 1        0.577        0.423
+#> 2        0.392        0.608
+#> 3        0.453        0.547
+#> 4        0.330        0.670
+#> 5        0.342        0.658
+#> 6        0.415        0.585
 ```
 :::
 
@@ -4067,7 +4068,7 @@ multinom_reg_fit
 #>   Penalty: 0.001, 0% L1
 #>   Device: "cpu"
 #>   # Parameters: 9
-#>   validation loss after 3 epochs: 0.954
+#>   validation loss after 2 epochs: 0.954
 ```
 :::
 
@@ -4093,11 +4094,11 @@ predict(multinom_reg_fit, type = "prob", new_data = mtl_test)
 #>   .pred_one .pred_two .pred_three
 #>       <dbl>     <dbl>       <dbl>
 #> 1   0.133     0.190        0.677 
-#> 2   0.304     0.174        0.521 
+#> 2   0.304     0.175        0.521 
 #> 3   0.359     0.193        0.448 
 #> 4   0.983     0.00134      0.0161
 #> 5   0.946     0.00293      0.0506
-#> 6   0.00369   0.792        0.204 
+#> 6   0.00368   0.792        0.204 
 #> 7   0.0627    0.419        0.519 
 #> 8   0.442     0.0399       0.518
 ```
@@ -4398,25 +4399,25 @@ predict(multinom_reg_fit, type = "class", new_data = mtl_test)
 #>   <fct>      
 #> 1 three      
 #> 2 three      
-#> 3 <NA>       
+#> 3 two        
 #> 4 <NA>       
 #> 5 <NA>       
 #> 6 three      
 #> 7 three      
 #> 8 three
 predict(multinom_reg_fit, type = "prob", new_data = mtl_test)
-#> 1/1 - 0s - 20ms/step
+#> 1/1 - 0s - 22ms/step
 #> # A tibble: 8 × 3
 #>   .pred_one .pred_two .pred_three
 #>       <dbl>     <dbl>       <dbl>
-#> 1     0.320    0.545        0.135
-#> 2     0.360    0.363        0.276
-#> 3     0.357    0.284        0.359
-#> 4     0.208    0.0548       0.737
-#> 5     0.312    0.156        0.531
-#> 6     0.334    0.506        0.161
-#> 7     0.346    0.462        0.193
-#> 8     0.328    0.523        0.149
+#> 1     0.320    0.546        0.134
+#> 2     0.361    0.363        0.275
+#> 3     0.359    0.283        0.358
+#> 4     0.212    0.0552       0.733
+#> 5     0.316    0.158        0.526
+#> 6     0.335    0.503        0.162
+#> 7     0.346    0.461        0.193
+#> 8     0.327    0.526        0.147
 ```
 :::
 
@@ -8038,18 +8039,18 @@ The holdout data can be predicted:
 
 ```{.r .cell-code}
 predict(linear_reg_fit, new_data = reg_test)
-#> 1/1 - 0s - 31ms/step
+#> 1/1 - 0s - 35ms/step
 #> # A tibble: 8 × 1
 #>     .pred
 #>     <dbl>
-#> 1 -0.431 
-#> 2  0.147 
-#> 3 -0.808 
-#> 4  1.10  
-#> 5  0.0963
-#> 6  0.0726
-#> 7  0.134 
-#> 8  0.556
+#> 1 -0.448 
+#> 2  0.153 
+#> 3 -0.823 
+#> 4  1.11  
+#> 5  0.0853
+#> 6  0.0681
+#> 7  0.130 
+#> 8  0.548
 ```
 :::
 
@@ -8614,7 +8615,7 @@ mlp_fit
 #>   Optimizer: "LBFGS"
 #>   Device: "cpu"
 #>   # Parameters: 13
-#>   scaled validation loss after 3 epochs: 0.465
+#>   scaled validation loss after 3 epochs: 0.477
 ```
 :::
 
@@ -8627,12 +8628,12 @@ predict(mlp_fit, new_data = reg_test)
 #> # A tibble: 8 × 1
 #>   .pred
 #>   <dbl>
-#> 1  32.2
+#> 1  32.1
 #> 2  33.9
-#> 3  27.3
-#> 4  44.7
+#> 3  27.1
+#> 4  44.8
 #> 5  37.0
-#> 6  35.3
+#> 6  35.2
 #> 7  35.8
 #> 8  41.7
 ```
@@ -8676,7 +8677,7 @@ mlp_fit
 #>   Optimizer: "LBFGS"
 #>   Device: "cpu"
 #>   # Parameters: 25
-#>   scaled validation loss after 29 epochs: 0.206
+#>   scaled validation loss after 25 epochs: 0.228
 ```
 :::
 
@@ -8689,14 +8690,14 @@ predict(mlp_fit, new_data = reg_test)
 #> # A tibble: 8 × 1
 #>   .pred
 #>   <dbl>
-#> 1  25.7
-#> 2  42.0
-#> 3  24.3
-#> 4  57.8
-#> 5  34.9
-#> 6  39.8
-#> 7  40.9
-#> 8  41.5
+#> 1  26.1
+#> 2  42.4
+#> 3  22.3
+#> 4  55.9
+#> 5  35.2
+#> 6  38.3
+#> 7  39.4
+#> 8  42.1
 ```
 :::
 
@@ -8833,18 +8834,18 @@ The holdout data can be predicted:
 
 ```{.r .cell-code}
 predict(mlp_fit, new_data = reg_test)
-#> 1/1 - 0s - 31ms/step
+#> 1/1 - 0s - 60ms/step
 #> # A tibble: 8 × 1
 #>     .pred
 #>     <dbl>
-#> 1 -0.0432
-#> 2 -0.143 
-#> 3 -0.0172
-#> 4 -0.155 
-#> 5 -0.104 
-#> 6 -0.106 
+#> 1 -0.0436
+#> 2 -0.141 
+#> 3 -0.0114
+#> 4 -0.156 
+#> 5 -0.106 
+#> 6 -0.107 
 #> 7 -0.112 
-#> 8 -0.138
+#> 8 -0.140
 ```
 :::
 
@@ -12428,7 +12429,7 @@ rand_forest_fit |>
 #>  agua            0.1.4      2024-06-04
 #>  aorsf           0.1.6      2025-12-11
 #>  baguette        1.2.0      2026-11-24
-#>  bonsai          0.4.1      2026-05-21
+#>  bonsai          0.5.0      2026-11-26
 #>  broom           1.0.13     2026-05-14
 #>  brulee          1.3.0      2026-11-25
 #>  C50             1.0.1      2026-11-23
@@ -12437,12 +12438,12 @@ rand_forest_fit |>
 #>  Cubist          1.0.0      2026-11-19
 #>  dbarts          0.9-34     2026-08-21
 #>  dials           1.4.5      2026-11-11
-#>  discrim         1.1.0      2025-12-02
+#>  discrim         1.2.0      2026-11-26
 #>  dplyr           1.2.1      2026-04-03
 #>  earth           5.3.6      2026-08-21
-#>  flexsurv        2.3.2      2024-08-17
-#>  gee             4.13-30    2026-08-03
-#>  ggplot2         4.0.4      2026-11-14
+#>  flexsurv        2.4.0      2026-12-08
+#>  gee             4.13-31    2026-11-30
+#>  ggplot2         4.0.5      2026-12-03
 #>  glmnet          5.2        2026-10-28
 #>  grf             2.6.1      2026-03-04
 #>  h2o             3.44.0.3   2024-01-11
@@ -12457,10 +12458,10 @@ rand_forest_fit |>
 #>  lme4            2.1-0      2026-10-23
 #>  mboost          2.9-14     2026-09-06
 #>  mda             0.5-5      2024-11-07
-#>  mixOmics        6.36.0     2026-04-28 Bioconductor 3.23 (R 4.6.2)
+#>  mixOmics        6.38.0     2026-11-23 Bioconductor 3.24 (R 4.6.2)
 #>  multilevelmod   1.0.0      2022-06-17
 #>  naivebayes      1.0.0      2024-03-16
-#>  parsnip         1.6.1      2026-09-27
+#>  parsnip         1.7.0      2026-11-26
 #>  partykit        1.3-2      2026-11-07
 #>  pec             2025.06.24 2025-07-24
 #>  plsmod          1.0.0      2022-09-06
@@ -12475,9 +12476,9 @@ rand_forest_fit |>
 #>  rlang           1.3.0      2026-07-05
 #>  rsample         1.3.2      2026-01-30
 #>  rstanarm        2.32.2     2025-09-30
-#>  rules           1.0.3      2026-01-27
+#>  rules           1.1.0      2026-11-26
 #>  sda             1.3.9      2025-04-08
-#>  sparklyr        1.9.6      2026-10-05
+#>  sparklyr        1.9.7      2026-12-05
 #>  sparsediscrim   0.3.0      2021-07-01
 #>  survival        3.8-13     2026-11-23
 #>  tibble          3.3.1      2026-01-11

@@ -409,13 +409,13 @@ For regression models, there is `cal_plot_regression()` and `cal_*_linear()`. Th
 #>  betacal      0.1.0   2017-02-25
 #>  broom        1.0.13  2026-05-14
 #>  dials        1.4.5   2026-11-11
-#>  discrim      1.1.0   2025-12-02
+#>  discrim      1.2.0   2026-11-26
 #>  dplyr        1.2.1   2026-04-03
-#>  future       1.82.0  2026-11-02
-#>  ggplot2      4.0.4   2026-11-14
+#>  future       1.83.0  2026-12-05
+#>  ggplot2      4.0.5   2026-12-03
 #>  infer        1.1.0   2025-12-18
 #>  klaR         1.7-4   2026-02-23
-#>  parsnip      1.6.1   2026-09-27
+#>  parsnip      1.7.0   2026-11-26
 #>  probably     1.2.0   2025-10-16
 #>  purrr        1.2.2   2026-04-10
 #>  recipes      1.4.0   2026-08-24

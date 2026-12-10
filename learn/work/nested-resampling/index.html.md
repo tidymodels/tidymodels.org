@@ -381,11 +381,11 @@ The nested procedure produces a closer estimate to the approximate truth but the
 #>  dials        1.4.5   2026-11-11
 #>  dplyr        1.2.1   2026-04-03
 #>  furrr        0.4.0   2026-03-31
-#>  ggplot2      4.0.4   2026-11-14
+#>  ggplot2      4.0.5   2026-12-03
 #>  infer        1.1.0   2025-12-18
 #>  kernlab      0.9-33  2024-08-13
 #>  mlbench      2.1-11  2026-08-14
-#>  parsnip      1.6.1   2026-09-27
+#>  parsnip      1.7.0   2026-11-26
 #>  purrr        1.2.2   2026-04-10
 #>  recipes      1.4.0   2026-08-24
 #>  rlang        1.3.0   2026-07-05
