@@ -64,11 +64,11 @@ These are the fixed properties (attributes) for this object:
 ```{.r .cell-code}
 args(class_score)
 #> function (outcome_type = c("numeric", "factor"), predictor_type = c("numeric", 
-#> "factor"), case_weights = logical(0), range = integer(0), inclusive = logical(0), 
-#>     fallback_value = integer(0), score_type = character(0), transform_fn = function() NULL, 
-#>     direction = character(0), deterministic = logical(0), tuning = logical(0), 
-#>     calculating_fn = function() NULL, label = character(0), packages = character(0), 
-#>     results = data.frame()) 
+#>     "factor"), case_weights = logical(0), range = integer(0), 
+#>     inclusive = logical(0), fallback_value = integer(0), score_type = character(0), 
+#>     transform_fn = function() NULL, direction = character(0), 
+#>     deterministic = logical(0), tuning = logical(0), calculating_fn = function() NULL, 
+#>     label = character(0), packages = character(0), results = data.frame()) 
 #> NULL
 ```
 :::
@@ -489,13 +489,13 @@ ames_aov_fstat_res@results
 #> ─ Session info ─────────────────────────────────────────────────────
 #>  version  R version 4.6.2 (2026-10-29)
 #>  language (EN)
-#>  pandoc   3.1.3
+#>  pandoc   3.10
 #>  quarto   1.11.9
 #> 
 #> ─ Packages ─────────────────────────────────────────────────────────
 #>  package     version date (UTC)
 #>  dplyr       1.2.1   2026-04-03
-#>  filtro      0.2.0   2025-08-26
+#>  filtro      0.2.1   2026-12-11
 #>  ggplot2     4.0.5   2026-12-03
 #>  modeldata   1.6.0   2026-08-21
 #>  purrr       1.2.2   2026-04-10
