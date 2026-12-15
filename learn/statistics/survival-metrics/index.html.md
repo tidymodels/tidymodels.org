@@ -414,7 +414,7 @@ tidymodels has two time-dependent metrics for characterizing the performance of 
 #>  parsnip        1.7.0   2026-11-26
 #>  patchwork      1.3.2   2025-08-25
 #>  probably       1.2.0   2025-10-16
-#>  purrr          1.2.2   2026-04-10
+#>  purrr          1.3.0   2026-12-15
 #>  recipes        1.4.0   2026-08-24
 #>  rlang          1.3.0   2026-07-05
 #>  rsample        1.3.2   2026-01-30

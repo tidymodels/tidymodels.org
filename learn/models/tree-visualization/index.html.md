@@ -353,7 +353,7 @@ Each visualization approach emphasizes different aspects of the model.
 #>  parsnip       1.7.0   2026-11-26
 #>  parttree      0.1.3   2026-03-31
 #>  partykit      1.3-2   2026-11-07
-#>  purrr         1.2.2   2026-04-10
+#>  purrr         1.3.0   2026-12-15
 #>  rattle        5.6.2   2026-02-08
 #>  recipes       1.4.0   2026-08-24
 #>  rlang         1.3.0   2026-07-05

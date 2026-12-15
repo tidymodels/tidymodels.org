@@ -653,7 +653,7 @@ Machine learning models can both have significant positive impacts on our lives 
 #>  ggplot2         4.0.5   2026-12-03
 #>  infer           1.1.0   2025-12-18
 #>  parsnip         1.7.0   2026-11-26
-#>  purrr           1.2.2   2026-04-10
+#>  purrr           1.3.0   2026-12-15
 #>  readmission     0.1.0   2023-12-07
 #>  recipes         1.4.0   2026-08-24
 #>  rlang           1.3.0   2026-07-05

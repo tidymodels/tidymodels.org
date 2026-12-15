@@ -581,7 +581,7 @@ The performance metrics from the test set are much closer to the performance met
 #>  infer        1.1.0   2025-12-18
 #>  kableExtra   1.4.1   2026-07-08
 #>  parsnip      1.7.0   2026-11-26
-#>  purrr        1.2.2   2026-04-10
+#>  purrr        1.3.0   2026-12-15
 #>  ranger       0.18.0  2026-01-16
 #>  recipes      1.4.0   2026-08-24
 #>  rlang        1.3.0   2026-07-05

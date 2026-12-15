@@ -85,7 +85,7 @@ flight_data <-
   na.omit() |> 
   # For creating models, it is better to have qualitative columns
   # encoded as factors (instead of character strings)
-  mutate_if(is.character, as.factor)
+  mutate(across(where(is.character), as.factor))
 ```
 :::
 
@@ -604,7 +604,7 @@ Not too bad! We leave it to the reader to test out this workflow [*without*](htt
 #>  lubridate      1.9.5    2026-02-04
 #>  nycflights13   1.0.2    2021-04-12
 #>  parsnip        1.7.0    2026-11-26
-#>  purrr          1.2.2    2026-04-10
+#>  purrr          1.3.0    2026-12-15
 #>  recipes        1.4.0    2026-08-24
 #>  rlang          1.3.0    2026-07-05
 #>  rsample        1.3.2    2026-01-30
