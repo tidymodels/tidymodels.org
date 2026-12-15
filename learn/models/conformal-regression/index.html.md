@@ -485,7 +485,7 @@ If you are interested and would like to learn more, try these resources:
 #>  nnet             7.3-21  2026-08-03
 #>  parsnip          1.7.0   2026-11-26
 #>  probably         1.2.0   2025-10-16
-#>  purrr            1.2.2   2026-04-10
+#>  purrr            1.3.0   2026-12-15
 #>  quantregForest   1.4-0   2026-07-03
 #>  recipes          1.4.0   2026-08-24
 #>  rlang            1.3.0   2026-07-05

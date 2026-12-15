@@ -240,7 +240,7 @@ This visually demonstrates that the subsampling mostly affects metrics that use 
 #>  infer        1.1.0   2025-12-18
 #>  klaR         1.7-4   2026-02-23
 #>  parsnip      1.7.0   2026-11-26
-#>  purrr        1.2.2   2026-04-10
+#>  purrr        1.3.0   2026-12-15
 #>  readr        2.2.0   2026-02-19
 #>  recipes      1.4.0   2026-08-24
 #>  rlang        1.3.0   2026-07-05

@@ -854,7 +854,7 @@ There could be. If you have a suggestion, please add a [GitHub issue](https://gi
 #>  infer        1.1.0   2025-12-18
 #>  mda          0.5-5   2024-11-07
 #>  parsnip      1.7.0   2026-11-26
-#>  purrr        1.2.2   2026-04-10
+#>  purrr        1.3.0   2026-12-15
 #>  recipes      1.4.0   2026-08-24
 #>  rlang        1.3.0   2026-07-05
 #>  rsample      1.3.2   2026-01-30

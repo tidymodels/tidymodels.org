@@ -508,7 +508,7 @@ For more information on survival analysis with tidymodels see the [`survival ana
 #>  leaflet        2.2.3   2025-09-04
 #>  modeldatatoo   0.3.0   2024-03-29
 #>  parsnip        1.7.0   2026-11-26
-#>  purrr          1.2.2   2026-04-10
+#>  purrr          1.3.0   2026-12-15
 #>  recipes        1.4.0   2026-08-24
 #>  rlang          1.3.0   2026-07-05
 #>  rsample        1.3.2   2026-01-30

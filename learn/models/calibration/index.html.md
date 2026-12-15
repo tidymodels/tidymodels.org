@@ -417,7 +417,7 @@ For regression models, there is `cal_plot_regression()` and `cal_*_linear()`. Th
 #>  klaR         1.7-4   2026-02-23
 #>  parsnip      1.7.0   2026-11-26
 #>  probably     1.2.0   2025-10-16
-#>  purrr        1.2.2   2026-04-10
+#>  purrr        1.3.0   2026-12-15
 #>  recipes      1.4.0   2026-08-24
 #>  rlang        1.3.0   2026-07-05
 #>  rsample      1.3.2   2026-01-30
