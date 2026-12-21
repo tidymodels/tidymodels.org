@@ -221,7 +221,7 @@ library(agua)
 h2o_start()
 #> Warning: JAVA not found, H2O may take minutes trying to connect.
 #> Warning in h2o.clusterInfo(): 
-#> Your H2O cluster version is (2 years, 11 months and 19 days) old. There may be a newer version available.
+#> Your H2O cluster version is (3 years and 1 day) old. There may be a newer version available.
 #> Please download and install the latest version from: https://h2o-release.s3.amazonaws.com/h2o/latest_stable.html
 ```
 :::
@@ -3073,7 +3073,7 @@ The holdout data can be predicted:
 
 ```{.r .cell-code}
 predict(logistic_reg_fit, type = "class", new_data = bin_test)
-#> 1/1 - 0s - 31ms/step
+#> 1/1 - 0s - 36ms/step
 #> # A tibble: 6 × 1
 #>   .pred_class
 #>   <fct>      
@@ -3084,7 +3084,7 @@ predict(logistic_reg_fit, type = "class", new_data = bin_test)
 #> 5 Class2     
 #> 6 Class2
 predict(logistic_reg_fit, type = "prob", new_data = bin_test)
-#> 1/1 - 0s - 18ms/step
+#> 1/1 - 0s - 22ms/step
 #> # A tibble: 6 × 2
 #>   .pred_Class1 .pred_Class2
 #>          <dbl>        <dbl>
@@ -3934,7 +3934,7 @@ The holdout data can be predicted:
 
 ```{.r .cell-code}
 predict(mlp_fit, type = "class", new_data = bin_test)
-#> 1/1 - 0s - 32ms/step
+#> 1/1 - 0s - 36ms/step
 #> # A tibble: 6 × 1
 #>   .pred_class
 #>   <fct>      
@@ -3945,7 +3945,7 @@ predict(mlp_fit, type = "class", new_data = bin_test)
 #> 5 Class2     
 #> 6 Class2
 predict(mlp_fit, type = "prob", new_data = bin_test)
-#> 1/1 - 0s - 19ms/step
+#> 1/1 - 0s - 21ms/step
 #> # A tibble: 6 × 2
 #>   .pred_Class1 .pred_Class2
 #>          <dbl>        <dbl>
@@ -4393,7 +4393,7 @@ The holdout data can be predicted:
 
 ```{.r .cell-code}
 predict(multinom_reg_fit, type = "class", new_data = mtl_test)
-#> 1/1 - 0s - 32ms/step
+#> 1/1 - 0s - 35ms/step
 #> # A tibble: 8 × 1
 #>   .pred_class
 #>   <fct>      
@@ -4406,7 +4406,7 @@ predict(multinom_reg_fit, type = "class", new_data = mtl_test)
 #> 7 three      
 #> 8 three
 predict(multinom_reg_fit, type = "prob", new_data = mtl_test)
-#> 1/1 - 0s - 22ms/step
+#> 1/1 - 0s - 21ms/step
 #> # A tibble: 8 × 3
 #>   .pred_one .pred_two .pred_three
 #>       <dbl>     <dbl>       <dbl>
@@ -8039,7 +8039,7 @@ The holdout data can be predicted:
 
 ```{.r .cell-code}
 predict(linear_reg_fit, new_data = reg_test)
-#> 1/1 - 0s - 35ms/step
+#> 1/1 - 0s - 36ms/step
 #> # A tibble: 8 × 1
 #>     .pred
 #>     <dbl>
@@ -8834,7 +8834,7 @@ The holdout data can be predicted:
 
 ```{.r .cell-code}
 predict(mlp_fit, new_data = reg_test)
-#> 1/1 - 0s - 60ms/step
+#> 1/1 - 0s - 39ms/step
 #> # A tibble: 8 × 1
 #>     .pred
 #>     <dbl>
@@ -12422,7 +12422,7 @@ rand_forest_fit |>
 #>  version  R version 4.6.2 (2026-10-29)
 #>  language (EN)
 #>  pandoc   3.1.3
-#>  quarto   1.11.9
+#>  quarto   1.11.10
 #> 
 #> ─ Packages ─────────────────────────────────────────────────────────
 #>  package         version    date (UTC)
@@ -12431,7 +12431,7 @@ rand_forest_fit |>
 #>  baguette        1.2.0      2026-11-24
 #>  bonsai          0.5.0      2026-11-26
 #>  broom           1.0.13     2026-05-14
-#>  brulee          1.3.0      2026-11-25
+#>  brulee          1.3.1      2026-12-18
 #>  C50             1.0.1      2026-11-23
 #>  censored        0.4.0      2026-11-13
 #>  coin            1.4-6      2026-09-30
@@ -12456,7 +12456,7 @@ rand_forest_fit |>
 #>  LiblineaR       2.50-2     2026-11-09
 #>  lightgbm        4.7.0      2026-07-18
 #>  lme4            2.1-0      2026-10-23
-#>  mboost          2.9-14     2026-09-06
+#>  mboost          2.9-15     2026-12-12
 #>  mda             0.5-5      2024-11-07
 #>  mixOmics        6.38.0     2026-11-23 Bioconductor 3.24 (R 4.6.2)
 #>  multilevelmod   1.0.0      2022-06-17
@@ -12468,7 +12468,7 @@ rand_forest_fit |>
 #>  poissonreg      1.0.2      2026-04-20
 #>  prodlim         2026.03.11 2026-03-11
 #>  pscl            1.5.9      2024-01-31
-#>  purrr           1.2.2      2026-04-10
+#>  purrr           1.3.0      2026-12-15
 #>  quantreg        6.1        2025-03-10
 #>  randomForest    4.7-1.2    2024-09-22
 #>  ranger          0.18.0     2026-01-16
@@ -12492,7 +12492,7 @@ rand_forest_fit |>
 #> ─ Python configuration ─────────────────────────────────────────────
 #>  python:         /home/runner/.virtualenvs/r-keras/bin/python
 #>  libpython:      /opt/hostedtoolcache/Python/3.11.18/x64/lib/libpython3.11.so
-#>  pythonhome:     /home/runner/.virtualenvs/r-keras:/home/runner/.virtualenvs/r-keras
+#>  pythonhome:     /opt/hostedtoolcache/Python/3.11.18/x64:/opt/hostedtoolcache/Python/3.11.18/x64
 #>  version:        3.11.18 (main, Oct 26 2026, 02:48:34) [GCC 13.3.0]
 #>  numpy:          /home/runner/.virtualenvs/r-keras/lib/python3.11/site-packages/numpy
 #>  numpy_version:  2.4.6
