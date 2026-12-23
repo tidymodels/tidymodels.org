@@ -356,7 +356,7 @@ augment(recipe_res) |>
 #>  version  R version 4.6.2 (2026-10-29)
 #>  language (EN)
 #>  pandoc   3.1.3
-#>  quarto   1.11.9
+#>  quarto   1.11.10
 #> 
 #> ─ Packages ─────────────────────────────────────────────────────────
 #>  package      version date (UTC)
@@ -367,7 +367,7 @@ augment(recipe_res) |>
 #>  ggplot2      4.0.5   2026-12-03
 #>  infer        1.1.0   2025-12-18
 #>  kernlab      0.9-33  2024-08-13
-#>  mlbench      2.1-11  2026-08-14
+#>  mlbench      2.1-12  2026-12-23
 #>  parsnip      1.7.0   2026-11-26
 #>  purrr        1.3.0   2026-12-15
 #>  recipes      1.4.0   2026-08-24
